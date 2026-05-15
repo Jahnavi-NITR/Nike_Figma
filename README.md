@@ -34,6 +34,18 @@ nike-figma/
 
 ## Installation
 
+Go to project folder:
+
+```bash
+cd <project name>
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
 Run the development server:
 
 ```bash
