@@ -36,12 +36,6 @@ nike-figma/
 
 Clone the repository and install dependencies:
 
-```bash
-git clone https://github.com/Jahnavi-NITR/Nike_Figma.git
-cd Nike_Figma
-npm install
-```
-
 Run the development server:
 
 ```bash
