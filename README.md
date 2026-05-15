@@ -32,9 +32,7 @@ nike-figma/
 │       └── flipkart.png        
 ```
 
-## Getting Started
-
-Clone the repository and install dependencies:
+## Installation
 
 Run the development server:
 
